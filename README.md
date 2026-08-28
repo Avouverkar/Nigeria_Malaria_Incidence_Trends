@@ -43,7 +43,7 @@ The main project file is the Excel workbook containing my dashboard, cleaned dat
 
 **Project Preview**
 
-![Nigeria Malaria Incidence Dashboard](dashboard-preview.jgp) 
+![image alt](https://github.com/Avouverkar/Nigeria_Malaria_Incidence_Trends/blob/9ec6ac5ce0b838466029cb7f288fe32252037eca/dashboard-preview.jpg)
 
 **Limitations**
 
