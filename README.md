@@ -43,6 +43,7 @@ The main project file is the Excel workbook containing my dashboard, cleaned dat
 
 **Project Preview**
 
+![Nigeria Malaria Incidence Dashboard](dashboard-preview.jgp) 
 
 **Limitations**
 
@@ -55,5 +56,7 @@ I am an Aspiring Data Analyst with a background in Chemistry and experience in I
 I am currently developing my skills in data analysis and visualization and interested in using data and technology to solve problems and support better decision-making.
 
 **Author:** Abubakar Ahmad Musa
+
 **Fellow ID:** FE/23/49992638 
+
 **Project:** 3MTT Data Analysis and Visualization Capstone Project
