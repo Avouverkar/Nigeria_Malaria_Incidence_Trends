@@ -41,6 +41,8 @@ I also learned how important it is to present data in a way that makes the main 
 
 The main project file is the Excel workbook containing my dashboard, cleaned dataset, and insight summary.
 
+<a href="https://github.com/Avouverkar/Nigeria_Malaria_Incidence_Trends/blob/5e5908af73a21e1f52279123d79d7866ce1eae05/3MTT_Nigeria_Malaria_Incidence_Capstone_Project.xlsx" >Click Here to Open the Project File/Excel Workbook!</a>
+
 **Project Preview**
 
 ![image alt](https://github.com/Avouverkar/Nigeria_Malaria_Incidence_Trends/blob/9ec6ac5ce0b838466029cb7f288fe32252037eca/dashboard-preview.jpg)
