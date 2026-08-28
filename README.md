@@ -59,4 +59,6 @@ I am currently developing my skills in data analysis and visualization and inter
 
 **Fellow ID:** FE/23/49992638 
 
+**Email Address:** abubakaravk@gmail.com
+
 **Project:** 3MTT Data Analysis and Visualization Capstone Project
